@@ -17,4 +17,4 @@ return min;
 }
 
 const cheap=getChepestPhone(phones);
-console.log(cheap)
+// console.log(cheap)
